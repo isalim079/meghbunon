@@ -49,6 +49,54 @@ export const categories: Category[] = [
       ],
     },
   },
+  {
+    slug: "nokshi-katha",
+    name: "Nokshi Katha",
+    tagline: "Hand-stitched Bengal heirloom quilts & tussar stoles",
+    description:
+      "Each Meghbunon Nokshi Katha is hand-stitched by women artisan collectives in Jessore, Mymensingh, and Jamalpur using fine running-stitch kantha needlework on layered unbleached cotton and natural tussar. Compared to machine-quilted throws, authentic Nokshi Katha carries months of patient handwork depicting padma lotus medallions, kalka paisleys, and river waves. Available as full-size bed quilts and wearable winter stoles from ৳3,650 to ৳11,500.",
+    heroImage: "/images/home/category-nokshi-katha.jpg",
+    heroAlt:
+      "Meghbunon Nokshi Katha Collection — hand-stitched warm ivory cotton heirloom quilt with midnight teal, maroon, and gold Bengali folk motifs",
+    order: 3,
+    isActive: true,
+    seo: {
+      title: "Nokshi Katha Collection — Hand-Stitched Quilts & Stoles",
+      description:
+        "Shop authentic Bangladeshi hand-stitched Nokshi Katha quilts, throws, and tussar stoles from Jessore and Jamalpur. Order on WhatsApp with delivery across Bangladesh.",
+      keywords: [
+        "nokshi katha bangladesh",
+        "nakshi kantha quilt dhaka",
+        "hand stitched kantha stole",
+        "jessore nokshi katha",
+        "meghbunon nokshi katha",
+      ],
+    },
+  },
+  {
+    slug: "churi",
+    name: "Churi",
+    tagline: "Matte reshmi glass bangles & antique brass kankon",
+    description:
+      "Meghbunon Churi sets celebrate the quiet music of Bangladeshi glass and brass bangles — from matte velvet-finish Reshmi Churi in our signature midnight teal and ivory palette to luminous Pohela Boishakh Kacher Churi paired with hand-finished brass kankon spacers. Curated to complement our Jamdani sharees and three-piece sets without overpowering them, every set arrives cushioned in a keepsake cotton-lined box. Prices range from ৳650 to ৳1,450.",
+    heroImage: "/images/home/category-churi.jpg",
+    heroAlt:
+      "Meghbunon Churi Collection — traditional Bangladeshi maroon, gold, and teal glass churi with antique brass kankon bangles on a woven cane tray",
+    order: 4,
+    isActive: true,
+    seo: {
+      title: "Churi Collection — Reshmi Glass Bangles & Brass Kankon",
+      description:
+        "Discover Meghbunon Bangladeshi Churi sets: matte Reshmi Churi, translucent Kacher Churi, and antique brass kankon curated for Eid, Pohela Boishakh, and weddings.",
+      keywords: [
+        "reshmi churi bangladesh",
+        "kacher churi dhaka",
+        "bangladeshi glass bangles",
+        "pohela boishakh churi",
+        "meghbunon churi",
+      ],
+    },
+  },
 ];
 
 export function getActiveCategories(): Category[] {

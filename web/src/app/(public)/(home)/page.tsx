@@ -6,6 +6,8 @@ import {
   Hero,
   CategorySplit,
   NewArrivals,
+  NokshiKathaShowcase,
+  ThreePieceAndChuriShowcase,
   BrandStory,
   FeaturedSharee,
   Craftsmanship,
@@ -18,14 +20,16 @@ import {
 } from "./_sections";
 
 export const metadata = buildMetadata({
-  title: "Meghbunon — Premium 3-Piece & Sharee in Bangladesh",
+  title: "Meghbunon — Jamdani Sharee, Three-Piece, Nokshi Katha & Churi in Bangladesh",
   description:
-    "Discover Meghbunon handloom jamdani sharees, muslin, Rajshahi silk, and stitched cotton-silk three-piece sets in Bangladesh. Order on WhatsApp with nationwide delivery.",
+    "Discover Meghbunon handloom Rupganj jamdani sharees, stitched Bangladeshi three-piece sets, hand-stitched Jessore nokshi katha, and curated reshmi churi. Order on WhatsApp with nationwide delivery.",
   path: "/",
   keywords: [
     "meghbunon",
     "jamdani sharee bangladesh",
     "three piece bangladesh",
+    "nokshi katha bangladesh",
+    "reshmi churi dhaka",
     "handloom sharee dhaka",
     "whatsapp clothing store bangladesh",
   ],
@@ -39,6 +43,8 @@ export default function HomePage() {
       <Marquee />
       <CategorySplit />
       <NewArrivals />
+      <NokshiKathaShowcase />
+      <ThreePieceAndChuriShowcase />
       <BrandStory />
       <FeaturedSharee />
       <Craftsmanship />

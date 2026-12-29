@@ -102,6 +102,6 @@ export const faqItems: FaqItem[] = [
     category: "About Meghbunon",
     question: "Does Meghbunon have a physical showroom or how can I contact you?",
     answer:
-      "Meghbunon currently operates as an online-first storefront from our studio in Dhanmondi, Dhaka, with direct nationwide delivery. You can reach our styling and order team Saturday through Thursday from 10:00 AM to 8:00 PM BST on WhatsApp, by email at hello@meghbunon.com, or through our Contact page.",
+      "Meghbunon operates online from Kalampur, Dhamrai, Dhaka, Bangladesh with nationwide courier delivery across all 64 districts. Customer visits and in-person pickup are not available yet. You can reach our order and styling team Saturday through Thursday, 10:00 AM to 8:00 PM BST on WhatsApp at +880 1517-804568 or +880 1997-725108, or by email at hello@meghbunon.com.",
   },
 ];

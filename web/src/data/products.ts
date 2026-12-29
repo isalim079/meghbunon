@@ -932,6 +932,341 @@ Includes lined stitched kameez, matching trousers, and a 2.5-metre bordered dupa
     tags: ["three-piece", "handloom", "olive", "linen", "everyday"],
     publishedAt: "2026-12-12T00:00:00.000Z",
   },
+
+  /* ===================== NOKSHI KATHA COLLECTION (3) ===================== */
+  {
+    id: "p-017",
+    sku: "MB-NKT-001",
+    slug: "padma-heirloom-nokshi-katha",
+    name: "Padma Heirloom Nokshi Katha",
+    category: "nokshi-katha",
+    subcategory: "quilt",
+    price: 9800,
+    comparePrice: 11200,
+    currency: "BDT",
+    shortDescription:
+      "Full-size hand-stitched Bangladeshi Nokshi Katha quilt in unbleached ivory cotton embroidered with lotus medallions and kalka paisleys.",
+    description: `Hand-stitched over six weeks by women artisans in Jessore, Padma Heirloom Nokshi Katha brings centuries of rural Bengali storytelling into a calm, architectural colour palette. Four layers of soft, breathable unbleached cotton are quilted entirely by hand using fine running stitches that give the cloth its signature gentle ripple.
+
+Central padma (lotus) rosettes, kalka paisleys, and rhythmic border bands are worked in midnight teal, deep maroon, and muted champagne-gold cotton threads. Breathable enough for Dhaka's mild winters and air-conditioned rooms, and heirloom-worthy as a wedding gift or bed throw.
+
+Arrives folded inside a reusable unbleached cotton storage wrap.`,
+    fabric: "100% layered unbleached handloom cotton",
+    work: "Hand-stitched traditional Bengali kantha running stitch",
+    origin: "Jessore, Bangladesh",
+    attributes: [
+      { label: "Dimensions", value: "90 × 100 inches (King / Queen bed)" },
+      { label: "Layers", value: "4-ply soft unbleached cotton" },
+      { label: "Crafting time", value: "6–8 weeks of hand needlework" },
+      { label: "Motifs", value: "Padma lotus, kalka paisley & folk borders" },
+      { label: "Occasion", value: "Heirloom bedding, wedding gift, living throw" },
+    ],
+    colors: [
+      { name: "Warm Ivory", hex: "#F7F5F0" },
+      { name: "Midnight Teal", hex: "#20353A" },
+    ],
+    sizes: [],
+    measurements: { Length: "100 in (254 cm)", Width: "90 in (228 cm)" },
+    careInstructions: [
+      "Dry clean recommended for the first wash",
+      "Gentle cold hand wash or delicate cycle with mild liquid detergent thereafter",
+      "Dry flat in shade; never wring or tumble dry",
+    ],
+    images: [
+      {
+        src: "/images/products/padma-nokshi-katha-01.jpg",
+        alt: "Meghbunon Padma Heirloom Nokshi Katha — hand-stitched warm ivory cotton quilt with midnight teal and maroon lotus motifs",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/home/category-nokshi-katha.jpg",
+        alt: "Meghbunon Padma Heirloom Nokshi Katha — draped over dark teak chowki and cane stool in sunlit Dhaka room",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+    inStock: true,
+    stockCount: 3,
+    isNew: true,
+    isFeatured: true,
+    tags: ["nokshi katha", "kantha", "quilt", "jessore", "heirloom", "hand-stitched"],
+    publishedAt: "2026-12-29T00:00:00.000Z",
+  },
+  {
+    id: "p-018",
+    sku: "MB-NKT-002",
+    slug: "shital-tussar-nokshi-stole",
+    name: "Shital Tussar Nokshi Stole",
+    category: "nokshi-katha",
+    subcategory: "stole",
+    price: 4450,
+    currency: "BDT",
+    shortDescription:
+      "Wearable undyed tussar-cotton Nokshi Katha shawl hand-embroidered with Bengali folk vines, birds, and geometric borders.",
+    description: `Shital translates the intimacy of Bangladeshi Nokshi Katha into a featherlight wearable stole for winter mornings, cultural evenings, and travel. Woven in natural undyed tussar-cotton and hand-embroidered by craftswomen in Jamalpur, the stole features delicate folk birds, flowering vines, and clean running-stitch borders in midnight teal, rust terracotta, and antique gold.
+
+Drape it over a plain ivory kurta, a monochrome three-piece, or a cotton sharee for instant Bengali heritage character without heaviness.`,
+    fabric: "Handloom tussar-cotton blend",
+    work: "Fine Jamalpur hand-stitched kantha embroidery",
+    origin: "Jamalpur, Mymensingh, Bangladesh",
+    attributes: [
+      { label: "Dimensions", value: "2.3 m × 0.95 m (generous shawl drape)" },
+      { label: "Fabric", value: "Natural undyed tussar-cotton" },
+      { label: "Stitching", value: "100% hand-worked kantha needlework" },
+      { label: "Occasion", value: "Winter mornings, evening layering, gifting" },
+    ],
+    colors: [{ name: "Natural Tussar", hex: "#E8DFCF" }],
+    sizes: [],
+    measurements: { Length: "2.3 m", Width: "0.95 m" },
+    careInstructions: [
+      "Dry clean only",
+      "Steam iron lightly on the reverse side",
+      "Store folded in a breathable cotton wrap",
+    ],
+    images: [
+      {
+        src: "/images/products/shital-nokshi-stole-01.jpg",
+        alt: "Meghbunon Shital Tussar Nokshi Stole — Bangladeshi woman draping hand-stitched tussar kantha shawl on Dhaka veranda",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/products/padma-nokshi-katha-01.jpg",
+        alt: "Meghbunon Shital Tussar Nokshi Stole — close-up of traditional Bangladeshi kantha embroidery texture",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+    inStock: true,
+    stockCount: 6,
+    isNew: true,
+    isFeatured: true,
+    tags: ["nokshi katha", "stole", "shawl", "tussar", "jamalpur", "winter"],
+    publishedAt: "2026-12-29T00:00:00.000Z",
+  },
+  {
+    id: "p-019",
+    sku: "MB-NKT-003",
+    slug: "mymensingh-folk-nokshi-throw",
+    name: "Mymensingh Folk Nokshi Throw",
+    category: "nokshi-katha",
+    subcategory: "throw",
+    price: 6850,
+    currency: "BDT",
+    shortDescription:
+      "Medium-weight layered cotton Nokshi Katha living-room throw quilted with river-wave, floral, and dhanshish rice-stalk motifs.",
+    description: `Sized thoughtfully for a reading chair, wooden diwan, or single bed, Mymensingh Folk Nokshi Throw brings tactile warmth to modern Bangladeshi interiors. Three layers of soft cotton are bound together with dense hand-stitched ripples in muted earth tones, midnight teal, and terracotta maroon.
+
+Each throw is signed with subtle artisanal variations unique to the craftswoman who stitched it.`,
+    fabric: "100% layered combed cotton",
+    work: "Hand-stitched kantha floral & river-wave quilting",
+    origin: "Mymensingh, Bangladesh",
+    attributes: [
+      { label: "Dimensions", value: "60 × 88 inches (Diwan / Sofa throw)" },
+      { label: "Layers", value: "3-ply breathable cotton" },
+      { label: "Crafting time", value: "4 weeks of hand needlework" },
+      { label: "Occasion", value: "Home living, diwan drape, housewarming gift" },
+    ],
+    colors: [{ name: "Warm Ivory", hex: "#F7F5F0" }],
+    sizes: [],
+    measurements: { Length: "88 in (224 cm)", Width: "60 in (152 cm)" },
+    careInstructions: [
+      "Cold gentle hand wash with mild detergent",
+      "Dry flat in shade",
+    ],
+    images: [
+      {
+        src: "/images/home/category-nokshi-katha.jpg",
+        alt: "Meghbunon Mymensingh Folk Nokshi Throw — hand-stitched ivory kantha throw draped on dark teak bench",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/products/padma-nokshi-katha-01.jpg",
+        alt: "Meghbunon Mymensingh Folk Nokshi Throw — folded view showing layered kantha stitching",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+    inStock: true,
+    stockCount: 5,
+    isNew: true,
+    isFeatured: false,
+    tags: ["nokshi katha", "throw", "home", "mymensingh", "cotton", "hand-stitched"],
+    publishedAt: "2026-12-28T00:00:00.000Z",
+  },
+
+  /* ===================== CHURI COLLECTION (3) ===================== */
+  {
+    id: "p-020",
+    sku: "MB-CHR-001",
+    slug: "megh-reshmi-churi-set",
+    name: "Megh Reshmi Churi Set",
+    category: "churi",
+    subcategory: "reshmi",
+    price: 850,
+    currency: "BDT",
+    shortDescription:
+      "28-piece curated set of matte velvet-finish Bangladeshi Reshmi glass churi in midnight teal and warm ivory with antique brass kankon.",
+    description: `Curated specifically to pair with Meghbunon's midnight teal Jamdani sharees and ivory three-piece sets, Megh Reshmi Churi Set balances soft matte-finish glass bangles with four delicately textured antique champagne-gold brass kankon spacers.
+
+Unlike glossy plastic bangles, authentic matte Reshmi glass churi absorbs daylight softly and carries the unmistakable gentle chime of traditional Bengali glasswork. Packed in a cushioned cotton-lined gift box for safe delivery anywhere in Bangladesh.`,
+    fabric: "Matte velvet-finish glass & antique-toned brass",
+    work: "Curated 28-piece stack (24 Reshmi glass + 4 brass kankon)",
+    origin: "Old Dhaka, Bangladesh",
+    attributes: [
+      { label: "Set contents", value: "24 matte Reshmi churi + 4 brass kankon" },
+      { label: "Finish", value: "Soft matte velvet glass & brushed brass" },
+      { label: "Sizes", value: "2.4 (S), 2.6 (M), 2.8 (L)" },
+      { label: "Packaging", value: "Cushioned keepsake box" },
+      { label: "Pairing", value: "Midnight teal Jamdani & ivory three-piece" },
+    ],
+    colors: [
+      { name: "Midnight Teal", hex: "#20353A" },
+      { name: "Warm Ivory", hex: "#F7F5F0" },
+    ],
+    sizes: ["2.4", "2.6", "2.8"],
+    measurements: {
+      "2.4 (Small)": "57 mm inner diameter",
+      "2.6 (Medium)": "60 mm inner diameter",
+      "2.8 (Large)": "63 mm inner diameter",
+    },
+    careInstructions: [
+      "Store flat in the cushioned keepsake box away from moisture",
+      "Avoid direct perfume spray on the antique brass kankon spacers",
+      "Wipe gently with a dry soft cotton cloth after wear",
+    ],
+    images: [
+      {
+        src: "/images/products/megh-reshmi-churi-01.jpg",
+        alt: "Meghbunon Megh Reshmi Churi Set — matte midnight teal and ivory glass bangles with antique brass kankon on jamdani cloth",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/home/category-churi.jpg",
+        alt: "Meghbunon Megh Reshmi Churi Set — traditional Bangladeshi bangle curation",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+    inStock: true,
+    stockCount: 24,
+    isNew: true,
+    isFeatured: true,
+    tags: ["churi", "reshmi churi", "bangles", "midnight teal", "brass", "eid"],
+    publishedAt: "2026-12-29T00:00:00.000Z",
+  },
+  {
+    id: "p-021",
+    sku: "MB-CHR-002",
+    slug: "boishakh-kacher-churi-set",
+    name: "Boishakh Kacher Churi Set",
+    category: "churi",
+    subcategory: "kacher",
+    price: 1150,
+    comparePrice: 1350,
+    currency: "BDT",
+    shortDescription:
+      "32-piece festive translucent Bangladeshi Kacher Churi in deep maroon, gold, and emerald paired with pearl-beaded and engraved brass kankon.",
+    description: `Inspired by Pohela Boishakh mornings, Eid family gatherings, and Holud evenings in Dhaka, Boishakh Kacher Churi Set brings together gleaming translucent glass bangles in deep maroon, champagne gold, and emerald teal alongside engraved antique brass and delicate pearl-beaded kankon.
+
+Wear the full stack across both wrists for festive sharees, or split into lighter monochrome pairs for everyday cotton three-pieces.`,
+    fabric: "Translucent kiln-fired glass, antique brass & faux pearl",
+    work: "32-piece festive stack (24 glass churi + 8 kankon spacers)",
+    origin: "Old Dhaka, Bangladesh",
+    attributes: [
+      { label: "Set contents", value: "24 Kacher churi + 4 brass + 4 pearl kankon" },
+      { label: "Finish", value: "Translucent luminous glass" },
+      { label: "Sizes", value: "2.4 (S), 2.6 (M), 2.8 (L)" },
+      { label: "Occasion", value: "Pohela Boishakh, Eid, wedding, Holud" },
+    ],
+    colors: [
+      { name: "Deep Maroon", hex: "#6B1F2A" },
+      { name: "Champagne Gold", hex: "#C1A67E" },
+    ],
+    sizes: ["2.4", "2.6", "2.8"],
+    measurements: {
+      "2.4 (Small)": "57 mm inner diameter",
+      "2.6 (Medium)": "60 mm inner diameter",
+      "2.8 (Large)": "63 mm inner diameter",
+    },
+    careInstructions: [
+      "Keep dry and store inside the padded Meghbunon box",
+      "Avoid knocking glass bangles against hard stone surfaces",
+    ],
+    images: [
+      {
+        src: "/images/products/boishakh-kacher-churi-01.jpg",
+        alt: "Meghbunon Boishakh Kacher Churi Set — maroon, gold, and emerald glass bangles with brass and pearl kankon on a cane tray",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/products/megh-reshmi-churi-01.jpg",
+        alt: "Meghbunon Boishakh Kacher Churi Set — close-up of Bangladeshi glass churi craftsmanship",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+    inStock: true,
+    stockCount: 18,
+    isNew: true,
+    isFeatured: true,
+    tags: ["churi", "kacher churi", "pohela boishakh", "maroon", "glass bangles", "festive"],
+    publishedAt: "2026-12-29T00:00:00.000Z",
+  },
+  {
+    id: "p-022",
+    sku: "MB-CHR-003",
+    slug: "sonargaon-brass-churi-set",
+    name: "Sonargaon Brass & Glass Churi",
+    category: "churi",
+    subcategory: "brass",
+    price: 1350,
+    currency: "BDT",
+    shortDescription:
+      "Heritage pairing of hand-engraved Old Dhaka antique brass kankon with matte midnight teal and ivory Bangladeshi glass churi.",
+    description: `Designed for quiet-luxury minimalists who prefer refined metallic texture over bright shine, Sonargaon Brass & Glass Churi pairs six intricately engraved antique brass bangles with twenty-four slender matte glass churi. Light enough for all-day wear with Tangail cotton sharees or handloom linen three-pieces.`,
+    fabric: "Hand-engraved antique brass & matte glass",
+    work: "30-piece heritage set (24 glass churi + 6 engraved brass kankon)",
+    origin: "Old Dhaka, Bangladesh",
+    attributes: [
+      { label: "Set contents", value: "24 matte glass churi + 6 engraved brass kankon" },
+      { label: "Sizes", value: "2.4 (S), 2.6 (M), 2.8 (L)" },
+      { label: "Occasion", value: "Everyday heritage, dinner, gifting" },
+    ],
+    colors: [
+      { name: "Champagne Gold", hex: "#C1A67E" },
+      { name: "Midnight Teal", hex: "#20353A" },
+    ],
+    sizes: ["2.4", "2.6", "2.8"],
+    careInstructions: [
+      "Store in a dry zip pouch or the provided cotton-lined box",
+      "Avoid water and perfume contact on engraved brass",
+    ],
+    images: [
+      {
+        src: "/images/products/megh-reshmi-churi-01.jpg",
+        alt: "Meghbunon Sonargaon Brass & Glass Churi — antique brass kankon paired with matte teal and ivory glass bangles",
+        width: 1200,
+        height: 1600,
+      },
+      {
+        src: "/images/products/boishakh-kacher-churi-01.jpg",
+        alt: "Meghbunon Sonargaon Brass & Glass Churi — heritage bangle assortment on cane tray",
+        width: 1200,
+        height: 1600,
+      },
+    ],
+    inStock: true,
+    stockCount: 15,
+    isNew: true,
+    isFeatured: false,
+    tags: ["churi", "brass", "kankon", "heritage", "bangladesh", "gifting"],
+    publishedAt: "2026-12-28T00:00:00.000Z",
+  },
 ];
 
 export function getAllProducts(): Product[] {

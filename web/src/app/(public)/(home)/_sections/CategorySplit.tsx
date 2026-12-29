@@ -15,52 +15,53 @@ export function CategorySplit() {
       <Container>
         <SectionHeading
           eyebrow="Collections"
-          title="Two quiet disciplines of Bengali dress"
-          description="Handwoven heirloom sharees from Rupganj, Tangail, and Rajshahi alongside tailored three-piece sets cut for Dhaka's climate."
+          title="Four living disciplines of Bangladeshi craft"
+          description="Handloom Rupganj jamdani sharees, breathable Dhaka three-piece sets, hand-stitched Jessore nokshi katha, and curated Old Dhaka churi."
           ctaLabel="Shop all pieces"
           ctaHref="/shop"
         />
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-14 lg:grid-cols-12 lg:gap-8">
-          {activeCategories.map((cat, idx) => (
-            <Reveal
-              key={cat.slug}
-              delay={idx * 0.1}
-              className={idx === 0 ? "lg:col-span-7" : "lg:col-span-5"}
-            >
-              <Link
-                href={`/shop/${cat.slug}`}
-                className="group relative block aspect-[3/4] overflow-hidden rounded-[var(--radius)] bg-ivory sm:aspect-[4/5] lg:aspect-auto lg:h-[580px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-4"
-              >
-                <Image
-                  src={cat.heroImage}
-                  alt={cat.heroAlt}
-                  fill
-                  sizes={
-                    idx === 0
-                      ? "(max-width:1023px) 100vw, 58vw"
-                      : "(max-width:1023px) 100vw, 42vw"
-                  }
-                  className="object-cover object-top transition-transform duration-700 ease-[var(--ease-brand)] group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-teal-900/75 via-teal-900/15 to-transparent transition-opacity duration-500 group-hover:from-teal-900/85" />
-                <div className="absolute inset-x-0 bottom-0 p-6 text-ivory sm:p-8 lg:p-10">
-                  <span className="inline-block h-px w-10 bg-gold transition-all duration-500 group-hover:w-16" />
-                  <h3 className="text-h2 mt-3 text-ivory">{cat.name}</h3>
-                  <p className="mt-2 max-w-[36ch] text-body text-teal-200 font-normal">
-                    {cat.tagline}
-                  </p>
-                  <span className="mt-5 inline-flex items-center gap-2 text-btn text-gold">
-                    <span>Explore {cat.name.toLowerCase()}</span>
-                    <ArrowRight
-                      className="size-4 transition-transform duration-300 group-hover:translate-x-1"
-                      aria-hidden="true"
-                    />
-                  </span>
-                </div>
-              </Link>
-            </Reveal>
-          ))}
+          {activeCategories.map((cat, idx) => {
+            const colSpan =
+              idx === 0 || idx === 3 ? "lg:col-span-7" : "lg:col-span-5";
+            const imgSizes =
+              idx === 0 || idx === 3
+                ? "(max-width:1023px) 100vw, 58vw"
+                : "(max-width:1023px) 100vw, 42vw";
+
+            return (
+              <Reveal key={cat.slug} delay={idx * 0.08} className={colSpan}>
+                <Link
+                  href={`/shop/${cat.slug}`}
+                  className="group relative block aspect-[3/4] overflow-hidden rounded-[var(--radius)] bg-ivory sm:aspect-[4/5] lg:aspect-auto lg:h-[540px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-4"
+                >
+                  <Image
+                    src={cat.heroImage}
+                    alt={cat.heroAlt}
+                    fill
+                    sizes={imgSizes}
+                    className="object-cover object-top transition-transform duration-700 ease-[var(--ease-brand)] group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-teal-900/80 via-teal-900/20 to-transparent transition-opacity duration-500 group-hover:from-teal-900/90" />
+                  <div className="absolute inset-x-0 bottom-0 p-6 text-ivory sm:p-8 lg:p-10">
+                    <span className="inline-block h-px w-10 bg-gold transition-all duration-500 group-hover:w-16" />
+                    <h3 className="text-h2 mt-3 text-ivory">{cat.name}</h3>
+                    <p className="mt-2 max-w-[38ch] text-body text-teal-200 font-normal">
+                      {cat.tagline}
+                    </p>
+                    <span className="mt-5 inline-flex items-center gap-2 text-btn text-gold">
+                      <span>Explore {cat.name.toLowerCase()}</span>
+                      <ArrowRight
+                        className="size-4 transition-transform duration-300 group-hover:translate-x-1"
+                        aria-hidden="true"
+                      />
+                    </span>
+                  </div>
+                </Link>
+              </Reveal>
+            );
+          })}
         </div>
       </Container>
     </Section>

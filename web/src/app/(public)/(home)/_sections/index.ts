@@ -1,6 +1,8 @@
 export { Hero } from "./Hero";
 export { CategorySplit } from "./CategorySplit";
 export { NewArrivals } from "./NewArrivals";
+export { NokshiKathaShowcase } from "./NokshiKathaShowcase";
+export { ThreePieceAndChuriShowcase } from "./ThreePieceAndChuriShowcase";
 export { BrandStory } from "./BrandStory";
 export { FeaturedSharee } from "./FeaturedSharee";
 export { Craftsmanship } from "./Craftsmanship";

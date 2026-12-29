@@ -52,12 +52,18 @@ export default function ContactPage() {
           <div className="grid gap-12 lg:grid-cols-12">
             <Reveal className="space-y-6 lg:col-span-5">
               <div className="rounded-[var(--radius)] border border-line bg-ivory p-6 lg:p-8">
-                <h2 className="text-h3 text-teal">Dhaka Studio</h2>
+                <h2 className="text-h3 text-teal">
+                  {siteConfig.physicalShop.enabled
+                    ? siteConfig.physicalShop.label
+                    : "Online Orders & Support"}
+                </h2>
                 <ul className="mt-6 space-y-4 text-body-sm text-ink-2">
                   <li className="flex items-start gap-3">
                     <MapPin className="mt-0.5 size-4 shrink-0 text-gold-700" aria-hidden="true" />
                     <span>
-                      {siteConfig.address.street}, {siteConfig.address.display}
+                      {siteConfig.physicalShop.enabled && siteConfig.physicalShop.street
+                        ? `${siteConfig.physicalShop.street}, ${siteConfig.address.display}`
+                        : `${siteConfig.address.display} (Online & Courier Delivery Only)`}
                     </span>
                   </li>
                   {siteConfig.whatsappNumbers.map((num) => (

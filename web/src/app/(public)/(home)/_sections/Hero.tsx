@@ -1,10 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { Button } from "@/components/ui/button";
 import { ImageClipReveal } from "@/components/motion/ImageClipReveal";
+import { AmbientVideo } from "@/components/motion/AmbientVideo";
 
 export function Hero() {
   return (
@@ -19,9 +19,9 @@ export function Hero() {
           </div>
           <div className="lg:col-span-5 lg:pb-2">
             <p className="text-body-lg max-w-[44ch] text-ink-2">
-              Handloom Rupganj jamdani, sheer muslin, and breathable cotton-silk
-              three-piece sets — crafted in Bangladesh and delivered to your
-              door via WhatsApp.
+              Handloom Rupganj jamdani sharees, tailored Dhaka three-piece sets,
+              hand-stitched Jessore nokshi katha, and curated churi — crafted in
+              Bangladesh and delivered to your door via WhatsApp.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Button variant="primary" size="xl" asChild>
@@ -37,18 +37,16 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Editorial Hero Image — priority LCP image ONLY */}
+        {/* Editorial Hero Cinema Loop — instant poster LCP + seamless 8s ambient motion */}
         <ImageClipReveal
           immediate
           className="relative mt-10 aspect-[4/5] w-full rounded-[var(--radius)] bg-ivory sm:aspect-[16/10] lg:mt-14 lg:aspect-[16/9]"
         >
-          <Image
-            src="/images/home/hero-main.jpg"
-            alt="Meghbunon Meghla Signature Jamdani — midnight teal handloom sharee with champagne gold zari weave in sunlit courtyard"
-            fill
-            priority
-            sizes="(max-width: 1440px) 100vw, 1440px"
-            className="object-cover object-top"
+          <AmbientVideo
+            src="/videos/hero-jamdani-loop.mp4"
+            poster="/images/home/hero-main.jpg"
+            alt="Meghbunon Meghla Signature Jamdani — midnight teal handloom sharee with champagne gold zari weave on a sunlit Panam Nagar veranda"
+            className="object-top"
           />
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-teal-900/55 to-transparent" />
           <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-end justify-between gap-4 text-ivory sm:bottom-8 sm:left-8 sm:right-8">

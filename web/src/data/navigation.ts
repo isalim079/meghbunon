@@ -7,9 +7,10 @@ export const mainNavLinks: NavLink[] = [
   { label: "Shop", href: "/shop" },
   { label: "Sharee", href: "/shop/sharee" },
   { label: "Three-Piece", href: "/shop/three-piece" },
+  { label: "Nokshi Katha", href: "/shop/nokshi-katha" },
+  { label: "Churi", href: "/shop/churi" },
   { label: "Lookbook", href: "/lookbook" },
   { label: "About", href: "/about" },
-  { label: "FAQ", href: "/faq" },
 ];
 
 export const footerColumns = {
@@ -17,6 +18,8 @@ export const footerColumns = {
     { label: "Shop All", href: "/shop" },
     { label: "Sharee Collection", href: "/shop/sharee" },
     { label: "Three-Piece Collection", href: "/shop/three-piece" },
+    { label: "Nokshi Katha", href: "/shop/nokshi-katha" },
+    { label: "Churi & Bangles", href: "/shop/churi" },
     { label: "Lookbook", href: "/lookbook" },
     { label: "Wishlist", href: "/wishlist" },
   ],

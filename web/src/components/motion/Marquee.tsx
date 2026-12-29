@@ -7,10 +7,11 @@ import { gsap, registerGsapPlugins } from "@/lib/gsap";
 const ITEMS = [
   "Woven from Cloud & Thread",
   "Rupganj Handloom Jamdani",
-  "Nationwide Delivery Across Bangladesh",
-  "Direct WhatsApp Ordering",
+  "Jessore Hand-Stitched Nokshi Katha",
+  "Tailored Bangladeshi Three-Piece",
+  "Reshmi & Kacher Churi",
   "Pathrail Tangail Taant",
-  "Rajshahi Mulberry Silk",
+  "Nationwide Delivery Across Bangladesh",
 ];
 
 export function Marquee() {

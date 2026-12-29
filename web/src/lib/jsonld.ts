@@ -8,16 +8,23 @@ export function buildOrganizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: siteConfig.name,
+    alternateName: siteConfig.nameBn,
     legalName: siteConfig.legalName,
     url: siteConfig.url,
     logo: `${siteConfig.url}/og-image.png`,
     email: siteConfig.email,
     telephone: siteConfig.phone,
     foundingDate: String(siteConfig.foundingYear),
-    sameAs,
+    ...(sameAs.length > 0 ? { sameAs } : {}),
+    contactPoint: siteConfig.whatsappNumbers.map((num) => ({
+      "@type": "ContactPoint",
+      telephone: num.label,
+      contactType: "customer service",
+      areaServed: "BD",
+      availableLanguage: ["en", "bn"],
+    })),
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.address.street,
       addressLocality: siteConfig.address.city,
       addressRegion: siteConfig.address.region,
       postalCode: siteConfig.address.postalCode,
@@ -31,6 +38,7 @@ export function buildWebSiteJsonLd() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteConfig.name,
+    alternateName: siteConfig.nameBn,
     url: siteConfig.url,
     description: siteConfig.description,
     potentialAction: {
@@ -43,21 +51,32 @@ export function buildWebSiteJsonLd() {
 
 export function buildClothingStoreJsonLd() {
   const sameAs = Object.values(siteConfig.socials).filter(Boolean);
+  const isPhysicalShop = siteConfig.physicalShop.enabled;
+
   return {
     "@context": "https://schema.org",
-    "@type": "ClothingStore",
+    "@type": isPhysicalShop ? "ClothingStore" : "OnlineStore",
     name: siteConfig.name,
+    alternateName: siteConfig.nameBn,
     url: siteConfig.url,
     image: `${siteConfig.url}/og-image.png`,
     description: siteConfig.description,
     telephone: siteConfig.phone,
     email: siteConfig.email,
     priceRange: siteConfig.priceRange,
-    openingHours: "Sa-Th 10:00-20:00",
-    sameAs,
+    ...(sameAs.length > 0 ? { sameAs } : {}),
+    ...(isPhysicalShop && siteConfig.physicalShop.hours
+      ? { openingHours: siteConfig.physicalShop.hours }
+      : {}),
+    areaServed: {
+      "@type": "Country",
+      name: "Bangladesh",
+    },
     address: {
       "@type": "PostalAddress",
-      streetAddress: siteConfig.address.street,
+      ...(isPhysicalShop && siteConfig.physicalShop.street
+        ? { streetAddress: siteConfig.physicalShop.street }
+        : {}),
       addressLocality: siteConfig.address.city,
       addressRegion: siteConfig.address.region,
       postalCode: siteConfig.address.postalCode,

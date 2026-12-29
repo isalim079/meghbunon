@@ -1,4 +1,9 @@
-export type CategorySlug = "three-piece" | "sharee" | (string & {});
+export type CategorySlug =
+  | "sharee"
+  | "three-piece"
+  | "nokshi-katha"
+  | "churi"
+  | (string & {});
 
 export interface ProductImage {
   src: string;

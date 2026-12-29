@@ -20,7 +20,7 @@ export function GET() {
     `Website: ${base}`,
     `WhatsApp: ${siteConfig.whatsappNumbers.map((n) => n.label).join(" / ")}`,
     `Email: ${siteConfig.email}`,
-    `Address: ${siteConfig.address.street}, ${siteConfig.address.display}`,
+    `Base: ${siteConfig.address.display} (${siteConfig.address.displayBn}) — Online & nationwide courier delivery`,
     ``,
     `## Categories`,
     ``,
