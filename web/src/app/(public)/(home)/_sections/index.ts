@@ -1,0 +1,12 @@
+export { Hero } from "./Hero";
+export { CategorySplit } from "./CategorySplit";
+export { NewArrivals } from "./NewArrivals";
+export { BrandStory } from "./BrandStory";
+export { FeaturedSharee } from "./FeaturedSharee";
+export { Craftsmanship } from "./Craftsmanship";
+export { ParallaxCraft } from "./ParallaxCraft";
+export { ParallaxGallery } from "./ParallaxGallery";
+export { LookbookTeaser } from "./LookbookTeaser";
+export { Testimonials } from "./Testimonials";
+export { NewsletterCta } from "./NewsletterCta";
+export { LivingMosaicGallery } from "./LivingMosaicGallery";
