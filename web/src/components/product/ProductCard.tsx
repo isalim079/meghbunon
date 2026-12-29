@@ -51,6 +51,16 @@ export function ProductCard({
             />
           )}
 
+          {/* Subtle champagne-gold hairline frame & diagonal sheen sweep on hover */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 z-10 border border-transparent transition-colors duration-500 group-hover:border-gold/50"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-y-0 -left-full z-10 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-1000 ease-[var(--ease-brand)] group-hover:translate-x-[360%]"
+          />
+
           {/* Top-left stacked badges */}
           {(product.isNew || !product.inStock) && (
             <div className="pointer-events-none absolute left-3 top-3 z-10 flex flex-col items-start gap-1.5">

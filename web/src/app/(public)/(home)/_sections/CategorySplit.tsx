@@ -6,6 +6,26 @@ import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/motion/Reveal";
 import { getActiveCategories } from "@/data/categories";
+import type { Category } from "@/types/category";
+
+const collectionPhotos: Record<Category["slug"], { src: string; alt: string }> = {
+  sharee: {
+    src: "/images/home/editorial/sonargaon-jamdani.webp",
+    alt: "Handwoven Jamdani sharees displayed at the Sonargaon Crafts Centre in Bangladesh",
+  },
+  "three-piece": {
+    src: "/images/home/editorial/salwar-floral.webp",
+    alt: "Floral salwar kameez styled with a necklace",
+  },
+  "nokshi-katha": {
+    src: "/images/home/editorial/kantha-archive.webp",
+    alt: "Bengali kantha quilt with a central medallion and rows of hand-stitched folk motifs",
+  },
+  churi: {
+    src: "/images/home/editorial/bangles-display.webp",
+    alt: "Rows of colorful glass bangles on display",
+  },
+};
 
 export function CategorySplit() {
   const activeCategories = getActiveCategories();
@@ -23,6 +43,7 @@ export function CategorySplit() {
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:mt-14 lg:grid-cols-12 lg:gap-8">
           {activeCategories.map((cat, idx) => {
+            const photo = collectionPhotos[cat.slug];
             const colSpan =
               idx === 0 || idx === 3 ? "lg:col-span-7" : "lg:col-span-5";
             const imgSizes =
@@ -37,8 +58,8 @@ export function CategorySplit() {
                   className="group relative block aspect-[3/4] overflow-hidden rounded-[var(--radius)] bg-ivory sm:aspect-[4/5] lg:aspect-auto lg:h-[540px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-4"
                 >
                   <Image
-                    src={cat.heroImage}
-                    alt={cat.heroAlt}
+                    src={photo.src}
+                    alt={photo.alt}
                     fill
                     sizes={imgSizes}
                     className="object-cover object-top transition-transform duration-700 ease-[var(--ease-brand)] group-hover:scale-105"

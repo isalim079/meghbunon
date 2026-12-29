@@ -1,5 +1,9 @@
 export { Hero } from "./Hero";
 export { CategorySplit } from "./CategorySplit";
+export { MeghbunonEdit } from "./MeghbunonEdit";
+export { DetailsThatMatter } from "./DetailsThatMatter";
+export { ArtOfCraftsmanship } from "./ArtOfCraftsmanship";
+export { WeaveMotionShowcase } from "./WeaveMotionShowcase";
 export { NewArrivals } from "./NewArrivals";
 export { NokshiKathaShowcase } from "./NokshiKathaShowcase";
 export { ThreePieceAndChuriShowcase } from "./ThreePieceAndChuriShowcase";

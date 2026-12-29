@@ -9,11 +9,11 @@ import { gsap, registerGsapPlugins } from "@/lib/gsap";
 import { Container } from "@/components/ui/container";
 import { Section } from "@/components/ui/section";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { galleryPool, type GalleryPhoto } from "@/data/gallery";
+import { parallaxPhotos, type GalleryPhoto } from "@/data/gallery";
 
-const COL_1: GalleryPhoto[] = [galleryPool[0], galleryPool[7], galleryPool[4]];
-const COL_2: GalleryPhoto[] = [galleryPool[3], galleryPool[1], galleryPool[8]];
-const COL_3: GalleryPhoto[] = [galleryPool[2], galleryPool[5], galleryPool[6]];
+const COL_1 = parallaxPhotos.slice(0, 3);
+const COL_2 = parallaxPhotos.slice(3, 6);
+const COL_3 = parallaxPhotos.slice(6, 9);
 
 function ParallaxFrame({
   photo,

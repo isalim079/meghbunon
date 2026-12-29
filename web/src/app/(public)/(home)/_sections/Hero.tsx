@@ -37,34 +37,35 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Editorial Hero Cinema Loop — instant poster LCP + seamless 8s ambient motion */}
+        {/* Editorial Hero Cinema Loop — exact 16:9 across mobile, tablet & desktop so nothing crops */}
         <ImageClipReveal
           immediate
-          className="relative mt-10 aspect-[4/5] w-full rounded-[var(--radius)] bg-ivory sm:aspect-[16/10] lg:mt-14 lg:aspect-[16/9]"
+          className="relative mt-8 aspect-video w-full overflow-hidden rounded-[var(--radius)] bg-teal-900 sm:mt-10 lg:mt-14"
         >
           <AmbientVideo
-            src="/videos/hero-jamdani-loop.mp4"
-            poster="/images/home/hero-main.jpg"
-            alt="Meghbunon Meghla Signature Jamdani — midnight teal handloom sharee with champagne gold zari weave on a sunlit Panam Nagar veranda"
-            className="object-top"
+            src="/videos/meghbunon-hero.mp4"
+            poster="/images/home/hero-video-poster.jpg"
+            alt="Meghbunon — hand-stitched golden embroidery and cloud-loom brand film"
+            className="object-center"
           />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-teal-900/55 to-transparent" />
-          <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-end justify-between gap-4 text-ivory sm:bottom-8 sm:left-8 sm:right-8">
-            <div>
-              <p className="text-eyebrow text-gold">Signature Edition</p>
-              <p className="mt-1 text-h4 text-ivory">
-                Meghla Cotton-Silk Jamdani — Midnight Teal
-              </p>
-            </div>
-            <Link
-              href="/product/meghla-jamdani-midnight-teal"
-              className="inline-flex items-center gap-2 border-b border-gold pb-1 text-body-sm font-medium text-ivory transition-colors hover:text-gold"
-            >
-              <span>View piece</span>
-              <ArrowRight className="size-3.5" aria-hidden="true" />
-            </Link>
-          </div>
         </ImageClipReveal>
+
+        {/* Clean caption strip below video so the animated Meghbunon logo reveal is never obscured on mobile */}
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
+          <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <p className="text-eyebrow text-gold-700">Signature Craft Film</p>
+            <p className="text-body-sm font-medium text-teal">
+              Handloom Jamdani, Nokshi Katha & Tailored Three-Piece
+            </p>
+          </div>
+          <Link
+            href="/shop"
+            className="inline-flex items-center gap-2 border-b border-gold pb-0.5 text-body-sm font-medium text-teal transition-colors hover:text-gold-700"
+          >
+            <span>Explore collection</span>
+            <ArrowRight className="size-3.5" aria-hidden="true" />
+          </Link>
+        </div>
       </Container>
     </section>
   );

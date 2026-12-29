@@ -59,7 +59,7 @@ export function ParallaxCraft() {
         className="pointer-events-none absolute inset-0 will-change-transform"
       >
         <Image
-          src="/images/lookbook/rupganj-loom-craft.jpg"
+          src="/images/home/editorial/rupganj-weaver.webp"
           alt=""
           fill
           sizes="100vw"

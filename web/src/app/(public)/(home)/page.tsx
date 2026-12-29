@@ -2,9 +2,14 @@ import { buildMetadata } from "@/lib/seo";
 import { buildClothingStoreJsonLd } from "@/lib/jsonld";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Marquee } from "@/components/motion/Marquee";
+import { ThreadWeaveDivider } from "@/components/motion/ThreadWeaveDivider";
 import {
   Hero,
   CategorySplit,
+  MeghbunonEdit,
+  DetailsThatMatter,
+  ArtOfCraftsmanship,
+  WeaveMotionShowcase,
   NewArrivals,
   NokshiKathaShowcase,
   ThreePieceAndChuriShowcase,
@@ -42,9 +47,15 @@ export default function HomePage() {
       <Hero />
       <Marquee />
       <CategorySplit />
+      <MeghbunonEdit />
+      <DetailsThatMatter />
+      <ArtOfCraftsmanship />
+      <WeaveMotionShowcase />
       <NewArrivals />
+      <ThreadWeaveDivider label="JESSORE · NOKSHI KATHA" />
       <NokshiKathaShowcase />
       <ThreePieceAndChuriShowcase />
+      <ThreadWeaveDivider label="RUPGANJ · HANDLOOM HERITAGE" />
       <BrandStory />
       <FeaturedSharee />
       <Craftsmanship />

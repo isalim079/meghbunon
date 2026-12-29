@@ -26,8 +26,8 @@ const PILLARS = [
     title: "Calm tailoring & finishing",
     description:
       "Every three-piece is lined with breathable cotton voile and cut with generous seam allowances; every sharee arrives in a reusable cotton pouch.",
-    image: "/images/products/detail-embroidery-3pc.jpg",
-    alt: "Close-up of fine tonal resham and antique gold threadwork on Meghbunon cotton-silk fabric",
+    image: "/images/home/editorial/embroidery-hands.webp",
+    alt: "Hands embroidering a pattern on yellow fabric",
   },
 ];
 
