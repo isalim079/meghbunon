@@ -153,3 +153,17 @@ Use this log for every agent task in the project so the next agent can pick up f
 - **Verification and gaps**
   - Design-system token check clean across all new components. No `yarn build` or git commit run automatically per global workflow rules.
 - **Next action** Run `yarn build` or commit & push on user request.
+
+### 2026-12-30 12:26 (Asia/Dhaka) — Confirmed email, official Facebook page (`SEO-014`), and root `.gitignore` for `.DS_Store`
+
+- **Agent** Antigravity
+- **Task** SEO-014, repo `.gitignore` hygiene
+- **Status** Done
+- **Completed**
+  - Verified `hello@meghbunon.com` and configured `https://www.facebook.com/meghbunon079` in `web/src/data/site.ts` (automatically included in `Organization` & `OnlineStore` JSON-LD `sameAs`).
+  - Added official Facebook links in `web/src/components/layout/Footer.tsx`, `web/src/app/(public)/contact/page.tsx`, and `web/src/app/llms.txt/route.ts`.
+  - Created root `.gitignore` ignoring `.DS_Store`, `**/.DS_Store`, and `._*` across the entire repository.
+  - Updated `SEO-014` status to `Done` in `web/doc/SEO task.md`.
+- **Verification and gaps**
+  - Checked `git ls-files '*.DS_Store' '**/.DS_Store'` (none tracked). No build or commit run automatically per global rules.
+- **Next action** Commit & push on user request.

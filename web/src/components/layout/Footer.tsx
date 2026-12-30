@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowRight, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
@@ -162,6 +162,19 @@ export function Footer() {
                   {siteConfig.email}
                 </a>
               </li>
+              {siteConfig.socials.facebook && (
+                <li className="flex items-center gap-2.5">
+                  <ExternalLink className="size-4 shrink-0 text-gold" aria-hidden="true" />
+                  <a
+                    href={siteConfig.socials.facebook}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="transition-colors hover:text-ivory"
+                  >
+                    facebook.com/meghbunon079
+                  </a>
+                </li>
+              )}
               <li className="pt-1">
                 <a
                   href={buildGeneralWhatsAppUrl()}

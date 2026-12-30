@@ -1,0 +1,6 @@
+# macOS Finder metadata (root and all subdirectories)
+.DS_Store
+**/.DS_Store
+._*
+.AppleDouble
+.LSOverride

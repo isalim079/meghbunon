@@ -43,7 +43,9 @@ export const siteConfig = {
     courierOnlyNote: "Online ordering via WhatsApp with nationwide courier delivery. In-person visits and pickup are currently unavailable.",
   },
   socials: {
-    facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL || "",
+    facebook:
+      process.env.NEXT_PUBLIC_FACEBOOK_URL ||
+      "https://www.facebook.com/meghbunon079",
     instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL || "",
     tiktok: process.env.NEXT_PUBLIC_TIKTOK_URL || "",
     youtube: process.env.NEXT_PUBLIC_YOUTUBE_URL || "",

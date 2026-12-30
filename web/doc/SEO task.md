@@ -28,7 +28,7 @@ Use **Pending**, **In progress**, **Blocked**, **Ready to verify**, **Done** or 
 | SEO-011 | P0 | Blocked | Publish products after verifying photos, price, availability, fabric, sizing, claims and applicable policies. |
 | SEO-012 | P1 | Blocked | Verify Search Console and Bing Webmaster Tools and submit the sitemap once the public deployment and account access are available. |
 | SEO-013 | P2 | Future | Publish original Lookbook guides and monitor branded, category and Bangla queries, AI referrals and organic enquiries. |
-| SEO-014 | P2 | Future | Add the official Facebook URL once available. Verify links and organization markup. |
+| SEO-014 | P2 | Done | Add the official Facebook URL once available. Verify links and organization markup. |
 | SEO-015 | P2 | Future | Activate the physical shop once it opens. Verify the public address, directions, hours and pickup policy. Set up Google Business Profile and Maps once eligible. |
 
 ## Future shop and Facebook handoff

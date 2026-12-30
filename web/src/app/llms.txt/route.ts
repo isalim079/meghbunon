@@ -28,6 +28,9 @@ export function GET() {
     `- Base: ${siteConfig.address.display} (${siteConfig.address.displayBn})`,
     `- Operation: ${siteConfig.delivery.courierOnlyNote}`,
     `- Email: ${siteConfig.email}`,
+    ...(siteConfig.socials.facebook
+      ? [`- Facebook: ${siteConfig.socials.facebook}`]
+      : []),
     `- WhatsApp: ${siteConfig.whatsappNumbers.map((n) => n.label).join(" / ")}`,
     `- Support hours: ${siteConfig.hours}`,
     ``,

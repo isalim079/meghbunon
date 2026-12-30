@@ -1,5 +1,5 @@
 import * as React from "react";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
 import { siteConfig } from "@/data/site";
 import { buildMetadata } from "@/lib/seo";
@@ -88,6 +88,19 @@ export default function ContactPage() {
                       {siteConfig.email}
                     </a>
                   </li>
+                  {siteConfig.socials.facebook && (
+                    <li className="flex items-center gap-3">
+                      <ExternalLink className="size-4 shrink-0 text-gold-700" aria-hidden="true" />
+                      <a
+                        href={siteConfig.socials.facebook}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-teal"
+                      >
+                        facebook.com/meghbunon079
+                      </a>
+                    </li>
+                  )}
                   <li className="flex items-center gap-3">
                     <Clock className="size-4 shrink-0 text-gold-700" aria-hidden="true" />
                     <span>{siteConfig.hours}</span>
